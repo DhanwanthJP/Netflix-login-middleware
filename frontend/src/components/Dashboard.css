@@ -1,0 +1,153 @@
+
+
+.dashboard-page {
+  min-height: 100vh;
+  background-color: #141414;
+  color: #fff;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* Navbar */
+.dashboard-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 18px 56px;
+  background-color: #000;
+}
+
+.netflix-logo {
+  color: #e50914;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.user-email {
+  font-size: 0.875rem;
+  color: #ccc;
+}
+
+.signout-btn {
+  background-color: transparent;
+  border: 1px solid #e50914;
+  color: #e50914;
+  border-radius: 4px;
+  padding: 6px 16px;
+  font-size: 0.875rem;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.signout-btn:hover {
+  background-color: #e50914;
+  color: #fff;
+}
+
+/* Main content */
+.dashboard-main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 60px 20px;
+  gap: 48px;
+}
+
+.welcome-text {
+  font-size: 2rem;
+  font-weight: 400;
+  color: #fff;
+  letter-spacing: 1px;
+}
+
+/* Profile cards row */
+.profiles-row {
+  display: flex;
+  gap: 32px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+}
+
+.profile-avatar {
+  width: 100px;
+  height: 100px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.profile-card:hover .profile-avatar {
+  outline: 3px solid #fff;
+}
+
+.profile-name {
+  font-size: 0.9375rem;
+  color: #808080;
+}
+
+.profile-card:hover .profile-name {
+  color: #fff;
+}
+
+/* Info section */
+.dashboard-info {
+  text-align: center;
+  background-color: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 6px;
+  padding: 24px 40px;
+}
+
+.dashboard-info p {
+  font-size: 1.1rem;
+  color: #ccc;
+}
+
+.info-sub {
+  font-size: 0.875rem !important;
+  color: #666 !important;
+  margin-top: 8px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .dashboard-nav {
+    padding: 16px 20px;
+  }
+
+  .netflix-logo {
+    font-size: 1.5rem;
+  }
+
+  .user-email {
+    display: none;
+  }
+
+  .welcome-text {
+    font-size: 1.5rem;
+  }
+
+  .profile-avatar {
+    width: 72px;
+    height: 72px;
+    font-size: 1.75rem;
+  }
+}

@@ -1,0 +1,197 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  background-color: #000;
+  color: #fff;
+}
+
+/* Full-page layout */
+.login-page {
+  position: relative;
+  min-height: 100vh;
+  background-image: url("https://assets.nflxext.com/ffe/siteui/vlv3/93da5c27-be29-4e2c-9609-b2f7b3c7a9b0/web/IN-en-20240101-popsignuptwoweeks-perspective_alpha_website_large.jpg");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Dark overlay on top of background */
+.login-bg-overlay {
+  position: absolute;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  z-index: 0;
+}
+
+/* Top navbar */
+.login-nav {
+  position: relative;
+  z-index: 1;
+  padding: 20px 56px;
+}
+
+.netflix-logo {
+  color: #e50914;
+  font-size: 2rem;
+  font-weight: 900;
+  letter-spacing: 2px;
+  cursor: pointer;
+}
+
+/* Centered login card */
+.login-container {
+  position: relative;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 4px;
+  padding: 60px 68px 40px;
+  width: 100%;
+  max-width: 450px;
+  margin: 20px auto 80px;
+}
+
+.login-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #fff;
+  margin-bottom: 28px;
+}
+
+/* Server-side error banner */
+.server-error {
+  background-color: #e87c03;
+  color: #fff;
+  border-radius: 4px;
+  padding: 10px 16px;
+  font-size: 0.875rem;
+  margin-bottom: 16px;
+}
+
+/* Form layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Input fields */
+.form-input {
+  background-color: #333;
+  border: 1px solid #737373;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 1rem;
+  height: 50px;
+  padding: 16px 20px 0;
+  outline: none;
+  width: 100%;
+}
+
+.form-input::placeholder {
+  color: #8c8c8c;
+  font-size: 0.875rem;
+  padding-top: 4px;
+}
+
+.form-input:focus {
+  border-color: #a3a3a3;
+  background-color: #454545;
+}
+
+.form-input.input-error {
+  border-color: #e87c03;
+}
+
+/* Inline field error */
+.error-text {
+  color: #e87c03;
+  font-size: 0.8rem;
+  margin-top: 4px;
+  padding-left: 4px;
+}
+
+/* Sign In button */
+.login-btn {
+  background-color: #e50914;
+  border: none;
+  border-radius: 4px;
+  color: #fff;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 700;
+  height: 50px;
+  margin-top: 8px;
+  width: 100%;
+  letter-spacing: 0.5px;
+}
+
+.login-btn:hover {
+  background-color: #f6121d;
+}
+
+.login-btn:disabled {
+  background-color: #8b0000;
+  cursor: not-allowed;
+}
+
+/* Footer text below form */
+.login-footer {
+  margin-top: 12px;
+}
+
+.signup-text {
+  color: #737373;
+  font-size: 0.9375rem;
+  margin-top: 16px;
+}
+
+.signup-link {
+  color: #fff;
+  cursor: pointer;
+}
+
+.signup-link:hover {
+  text-decoration: underline;
+}
+
+.disclaimer {
+  color: #8c8c8c;
+  font-size: 0.8125rem;
+  margin-top: 16px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .login-nav {
+    padding: 20px 24px;
+  }
+
+  .login-container {
+    padding: 40px 24px 30px;
+    margin: 0 auto 40px;
+    max-width: 100%;
+    border-radius: 0;
+    background-color: rgba(0, 0, 0, 0.85);
+  }
+
+  .netflix-logo {
+    font-size: 1.5rem;
+  }
+
+  .login-title {
+    font-size: 1.75rem;
+  }
+}
